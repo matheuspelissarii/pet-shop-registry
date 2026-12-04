@@ -4,12 +4,24 @@ A Java desktop application (Swing GUI) for registering pet owners ("tutors") and
 
 ![Pets banner](pets.jpg)
 
+Project developed during the **Object-Oriented Programming** course at **PUCPR**, with the goal of applying OOP concepts to build a complete application, from the data model to the user interface.
+
+The system started as a text-mode version and evolved into a desktop application with a graphical interface, which required reorganizing the program logic to work with windows, buttons and events. Throughout development, the focus was on building a reliable system: data is saved automatically to a file, user input is validated, and if something goes wrong while saving, the operation is undone so the registry is not corrupted.
+
+## ✨ Features
+
+- Registration of tutors with one or more pets, with automatic age calculation
+- Tutor search by code and printing of the full registry
+- Deletion of tutors and pets (a tutor left without pets is removed automatically)
+- Log of the actions performed during the session
+
 ## 🛠️ Technologies
 
 `Java` · `Swing / AWT` · `Java Serialization (java.io)` · `java.time`
 
 ## ✅ Project stages
 
+- [x] Text-mode version *(mentioned in the project history; not included in this repository)*
 - [x] Domain classes: `Pet` and `Tutor` (with age calculation)
 - [x] Graphical interface with a main window and auxiliary windows
 - [x] Register a tutor with one or more pets (form with validation)
@@ -21,7 +33,6 @@ A Java desktop application (Swing GUI) for registering pet owners ("tutors") and
 - [x] Session log panel
 - [x] Sample data created when no data file exists
 - [ ] Edit existing tutor or pet data *(not implemented in the code)*
-- [ ] Course-specific stages/deliverables *(not provided: add them here)*
 
 ## 📦 Requirements
 
@@ -85,3 +96,10 @@ java PetShop
 ```
 
 Run the command from the project folder so `Pets.dat` and `pets.jpg` are found.
+
+## 🌟 Technical highlights
+
+- Object-Oriented Programming, with `Tutor` and `Pet` classes, encapsulation and collections (`ArrayList`)
+- Data persistence in a file through object serialization, recovered when the program opens
+- Input validation (nonexistent or future dates, empty fields, invalid codes)
+- Error handling: if saving fails, the operation is undone to keep the data consistent
