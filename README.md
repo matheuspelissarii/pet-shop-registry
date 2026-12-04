@@ -8,23 +8,23 @@ Project developed during the **Object-Oriented Programming** course at **PUCPR**
 
 The system started as a text-mode version and evolved into a desktop application with a graphical interface, which required reorganizing the program logic to work with windows, buttons and events. Throughout development, the focus was on building a reliable system: data is saved automatically to a file, user input is validated, and if something goes wrong while saving, the operation is undone so the registry is not corrupted.
 
-## ✨ Features
+## Features
 
 - Registration of tutors with one or more pets, with automatic age calculation
 - Tutor search by code and printing of the full registry
 - Deletion of tutors and pets (a tutor left without pets is removed automatically)
 - Log of the actions performed during the session
 
-## 🛠️ Technologies
+## Technologies
 
 `Java` · `Swing / AWT` · `Java Serialization (java.io)` · `java.time`
 
-## 📦 Requirements
+## Requirements
 
 - Java Development Kit (JDK) 8 or higher (the code uses `java.time`)
 - `pets.jpg` in the folder where the program runs (optional: if missing, the app still works and logs a warning)
 
-## ⚙️ How it works
+## How it works
 
 ### Files
 
@@ -63,8 +63,6 @@ The system started as a text-mode version and evolved into a desktop application
 - If the file does not exist, three sample tutors are created and saved.
 - If the file is incomplete or incompatible, the log warns the user and **saving is blocked** for that session, to avoid overwriting existing data.
 
-> ⚠️ `Pets.dat` depends on the current fields of `Tutor` and `Pet`. Changing those classes may make an existing file unreadable.
-
 ### Sample data
 
 | Code | Tutor | Pets |
@@ -73,7 +71,7 @@ The system started as a text-mode version and evolved into a desktop application
 | 2 | Maria Lopes | Loro (Papagaio) |
 | 3 | Roberto Silva | Nina (Cão) |
 
-## ▶️ How to run
+## How to run
 
 ```bash
 javac *.java
@@ -82,7 +80,7 @@ java PetShop
 
 Run the command from the project folder so `Pets.dat` and `pets.jpg` are found.
 
-## 🌟 Technical highlights
+## Technical highlights
 
 - Object-Oriented Programming, with `Tutor` and `Pet` classes, encapsulation and collections (`ArrayList`)
 - Data persistence in a file through object serialization, recovered when the program opens
