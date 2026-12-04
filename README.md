@@ -1,4 +1,4 @@
-# 🐾 Pet Shop Registry
+# Pet Shop Registry
 
 A Java desktop application (Swing GUI) for registering pet owners ("tutors") and their pets, with data saved automatically to a local file using Java object serialization.
 
