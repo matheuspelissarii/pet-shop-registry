@@ -2,7 +2,7 @@
 
 A Java desktop application (Swing GUI) for registering pet owners ("tutors") and their pets, with data saved automatically to a local file using Java object serialization.
 
-![Pets banner](pets.jpg)
+![Pets banner](src/pets.jpg)
 
 Project developed during the **Object-Oriented Programming** course at **PUCPR**, with the goal of applying OOP concepts to build a complete application, from the data model to the user interface.
 
