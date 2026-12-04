@@ -19,21 +19,6 @@ The system started as a text-mode version and evolved into a desktop application
 
 `Java` · `Swing / AWT` · `Java Serialization (java.io)` · `java.time`
 
-## ✅ Project stages
-
-- [x] Text-mode version *(mentioned in the project history; not included in this repository)*
-- [x] Domain classes: `Pet` and `Tutor` (with age calculation)
-- [x] Graphical interface with a main window and auxiliary windows
-- [x] Register a tutor with one or more pets (form with validation)
-- [x] Print the whole registry
-- [x] Search a tutor by code
-- [x] Delete a tutor (and their pets)
-- [x] Delete a pet (removing the tutor if no pets remain)
-- [x] Persistence in `Pets.dat` (load on startup, save after every change)
-- [x] Session log panel
-- [x] Sample data created when no data file exists
-- [ ] Edit existing tutor or pet data *(not implemented in the code)*
-
 ## 📦 Requirements
 
 - Java Development Kit (JDK) 8 or higher (the code uses `java.time`)
